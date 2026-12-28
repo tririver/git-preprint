@@ -2,16 +2,52 @@
 
 We recommend a `README.md` and the full paper in HTML or PDF. If you offer both, link to both. Other formats, such as a notebook with rendered output, are welcome too.
 
-Put the title, authors, abstract and reading links at the top of the README.
+## README template
 
-## A PDF and a README
+Copy this into your paper’s `README.md`. Replace the placeholders and remove unused fields and links. Keep the title, authors, reading links and abstract at the top. Add the Zenodo version DOI to the current README once you’ve verified the archive.
 
-```text
-README.md
-paper.pdf
+```markdown
+# {{Paper title}}
+
+{{Authors in manuscript order}}
+
+[HTML]({{paper_url}}) · [PDF](paper.pdf) · [Code](code/) · [Slides](slides/) · [Talk]({{video_url}})
+
+## Abstract
+
+{{Author-written abstract}}
+
+## Paper information
+
+- **Subjects** {{Subject codes}}
+- **First shared** {{Original date and link to the first public version}}
+- **arXiv** [{{arXiv ID and version}}]({{version_url}}) · [DOI]({{arxiv_doi_url}})
+- **GitHub Release** [{{tag}}]({{release_url}}) {{Corresponding manuscript version and changes}}
+- **Zenodo version DOI** {{Verified DOI link for this release}}
+- **Journal reference** {{Publication details and journal DOI link}}
+- **Licenses** {{Terms for the manuscript, figures, code and data, including exceptions}}
+
+## Reproducibility
+
+{{Command to reproduce a result and link to instructions}}
+
+## Citation
+
+{{Suggested citation for this version}}
 ```
 
-Link to the paper with `[Read the PDF](paper.pdf)`. Add the version DOI once the archive is available.
+## Version numbering
+
+Choose any consistent numbering scheme. If you also use arXiv, consider matching the major number to the manuscript version and using minor numbers for GitHub-specific updates.
+
+| GitHub Release | arXiv manuscript | What changed |
+| --- | --- | --- |
+| `v2` | v2 | First GitHub release of the existing preprint |
+| `v2.1` | v2 | Added interactive figures |
+| `v2.2` | v2 | Added code and data |
+| `v3` | v3 | Revised the manuscript |
+
+If your numbering already differs, keep it. For example, write “GitHub `v1` is based on arXiv v2” and link to that specific arXiv version. If you start on GitHub, a simple sequence such as `v1`, `v2`, `v3` works too.
 
 ## An HTML edition on GitHub Pages
 
