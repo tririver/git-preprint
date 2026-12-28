@@ -44,7 +44,9 @@ Search GitHub for `topic:git-preprint topic:hep-th` or browse by subject.
    **Google Scholar** may group copies under [All versions](https://scholar.google.com/intl/en/scholar/help.html). If both appear separately in your profile, select them and click [Merge](https://scholar.google.com/intl/en/scholar/citations.html). Your profile counts each citing paper once. **INSPIRE** counts references linked to its records. If both copies have records, [report the duplicate](https://help.inspirehep.net/knowledge-base/corrections-2/) with both IDs. For a missing citation, [correct the reference](https://help.inspirehep.net/knowledge-base/correcting-references/) on the citing paper.
 6. **What about sharing older papers?**\
    It's up to your choice. arXiv already does an excellent job of preserving older papers. Consider giving readers a modern HTML edition with recorded talks, slides and code. To make clear when the work first appeared, include the original date and link to the arXiv entry or publication record.
-7. **How to contribute?**
+7. **How can I credit Git Preprint?**\
+   No citation or other credit is needed to use the Git Preprint convention. We’d appreciate a star on GitHub to help more researchers discover the project.
+8. **How to contribute?**
    - Tell your colleagues about Git Preprint.
    - Comment on our [Showcase](https://github.com/tririver/git-preprint/issues/1) to share papers featuring executable code and notebooks, machine-checkable proofs and calculations (e.g. in Lean), interactive simulations, real-time data visualizations, 3D models, animations, interactive figures, audio or videos. We especially welcome creative uses of the web that go beyond what a PDF can offer.
    - Submit a pull request to improve the website. Keep the core submission conventions unchanged so earlier papers remain easy to find without requiring authors to update their repositories. Any exception requires community consensus.
