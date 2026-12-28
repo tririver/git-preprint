@@ -39,7 +39,7 @@ Search GitHub for `topic:git-preprint topic:hep-th` or browse by subject.
 5. **What about sharing older papers?**\
    It's up to your choice. arXiv already does an excellent job of preserving older papers. Consider giving readers a modern HTML edition with recorded talks, slides and code. To make clear when the work first appeared, include the original date and link to the arXiv entry or publication record.
 6. **How to contribute?**\
-   Tell your colleagues about Git Preprint. [Open an issue](https://github.com/tririver/git-preprint/issues/new) to share examples of papers that use animations, interactive figures or videos to explain their results. We welcome pull requests to improve the website. Please wait for community consensus before changing the core submission conventions. Changes could make earlier papers harder to find or force authors to update their repositories.
+   Tell your colleagues about Git Preprint. [Open an issue](https://github.com/tririver/git-preprint/issues/new) to share examples of papers that use animations, interactive figures or videos to explain their results. We welcome pull requests to improve the website. We want to keep the core submission conventions unchanged so earlier papers remain easy to find without requiring authors to update their repositories. Any exception requires community consensus.
 
 ## License
 
