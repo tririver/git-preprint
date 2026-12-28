@@ -29,11 +29,11 @@ Search GitHub for `topic:git-preprint topic:hep-th` or browse by subject.
 ## FAQ
 
 1. **Should I follow these guidelines?**\
-   Not necessarily. Use whichever guidelines work for you. Shared conventions make your paper easier to find, and the more authors adopt them, the easier it becomes for everyone to discover new research.
+   Not necessarily. Use whichever guidelines work for you. Shared conventions make papers easier for everyone to find. If you use an AI assistant, specify any steps you want to change or skip.
 2. **How do I search by author?**\
    On Zenodo, use [`creators.name:"Last, First"`](https://zenodo.org/search?q=creators.name%3A%22Last%2C%20First%22), replacing the placeholders with the author’s name. To distinguish namesakes, use [`creators.orcid`](https://help.zenodo.org/guides/search/) when available.
 3. **How can my paper get indexed?**\
-   **INSPIRE** [recommends posting preprints to arXiv](https://help.inspirehep.net/knowledge-base/adding-material-to-inspire/). Its daily imports cover categories including `hep-th`, `gr-qc` and `astro-ph.CO`. A GitHub release and Zenodo DOI alone do not trigger that import. **Google Scholar** can crawl a public GitHub Pages site without arXiv. Include the full abstract, citation metadata and a link to the full text. [AGENTS.md](AGENTS.md#prepare-the-google-scholar-page) covers automatic setup.
+   **INSPIRE** [recommends posting preprints to arXiv](https://help.inspirehep.net/knowledge-base/adding-material-to-inspire/). Its daily imports cover categories including `hep-th`, `gr-qc` and `astro-ph.CO`. A GitHub release and Zenodo DOI alone do not trigger that import. **Google Scholar** can crawl a public GitHub Pages site without arXiv. For [optional indexing support](AGENTS.md#optional-google-scholar-indexing), ask your assistant to check the abstract, citation metadata and full-text links.
 4. **Can citations to the arXiv and GitHub versions be combined?**\
    **Google Scholar** may group copies under [All versions](https://scholar.google.com/intl/en/scholar/help.html). If both appear separately in your profile, select them and click [Merge](https://scholar.google.com/intl/en/scholar/citations.html). Your profile counts each citing paper once. **INSPIRE** counts references linked to its records. If both copies have records, [report the duplicate](https://help.inspirehep.net/knowledge-base/corrections-2/) with both IDs. For a missing citation, [correct the reference](https://help.inspirehep.net/knowledge-base/correcting-references/) on the citing paper.
 5. **What about sharing older papers?**\
