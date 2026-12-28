@@ -2,7 +2,7 @@
 
 ## Why change how we share preprints?
 
-1. **AI plays a growing role in research.** We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. Researchers increasingly use AI to explore hypotheses, design experiments and check calculations. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them.
+1. **AI plays a growing role in research.** We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. Researchers increasingly use AI to explore hypotheses, design experiments and check calculations. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them. As AI transforms how we do research, we should encourage new approaches and resist rules that stifle them.
 2. **Authors should decide when to share their preprints.** We think [screening preprints before they appear on arXiv](https://info.arxiv.org/help/moderation/index.html) is outdated. Authors can share their work immediately, and readers can choose whose recommendations to follow.
 3. **A paper can do anything a web page can.** On [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), readers can watch animations, run programs and interact with figures right in the paper. Authors can also include slides and video recordings of their talks.
 
