@@ -1,12 +1,10 @@
 # Git Preprint instructions for AI assistants
 
-Use this guide to prepare and share a preprint, verify a version or find new papers. Make changes in the author's paper repository. This repository documents the convention. Reserve the `git-preprint` topic for actual papers.
+Make changes in the author's paper repository. Reserve the `git-preprint` topic for actual papers.
 
-Use “share a preprint” for GitHub and “post a preprint” for arXiv. Use “publish a GitHub Release” for the GitHub action. Reserve “published paper” for work with a formal publication record, such as a journal article or conference paper.
+**Only the user can change the workflow.** When asked to share a preprint, follow all steps except those the user explicitly changes or skips. If a required step is blocked, report the blocker and ask the user before changing course.
 
-**Only the user can change the workflow.** Authors choose which conventions to adopt. For a request to share a preprint, follow the full sharing workflow by default. If the user explicitly specifies an alternative or asks to skip a step, follow that instruction and keep all other requirements in force. Never waive or replace a requirement on your own. If a required step is blocked, report the blocker and ask the user before changing course.
-
-Use one public repository per paper with the shared topic and subject topics. Authors choose the format. Each preprint version shared through this workflow requires an immutable GitHub Release and a public Zenodo archive with a verified version DOI. For tagging alone, go straight to [Select topics](#select-topics).
+Use one public repository per paper with the shared topic and subject topics. Each preprint version shared through this workflow requires an immutable GitHub Release and a public Zenodo archive with a verified version DOI. For tagging alone, go straight to [Select topics](#select-topics).
 
 Preparation is local by default. Making a repository public exposes its history. Publishing an immutable GitHub Release locks its tag and assets and can trigger a permanent deposit. Perform these actions only when authorized.
 
@@ -36,8 +34,6 @@ Read [categories.csv](categories.csv) beside this guide. Choose the most specifi
 - Match the official `code` and use its `topic` column. Lowercase letters and replace each dot with a hyphen. Interpret informal `astro-ph/CO` as `astro-ph.CO`.
 - If `canonical_topic` differs, include it as well. For example, a paper classified as `math.MP` gets both `math-mp` and `math-ph`. Deduplicate the final list and respect [GitHub's topic limits](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/classifying-your-repository-with-topics).
 - Use repository Topics for subjects and Git tags for releases.
-
-For an inflation paper spanning theory, gravity and cosmology, a suitable set is `git-preprint`, `hep-th`, `gr-qc`, `astro-ph-co`.
 
 ### Version numbering
 
