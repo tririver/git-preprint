@@ -46,7 +46,7 @@ Search GitHub for `topic:git-preprint topic:hep-th` or browse by subject.
    It's up to your choice. arXiv already does an excellent job of preserving older papers. Consider giving readers a modern HTML edition with recorded talks, slides and code. To make clear when the work first appeared, include the original date and link to the arXiv entry or publication record.
 7. **How to contribute?**
    - Tell your colleagues about Git Preprint.
-   - Share papers that use animations, interactive figures or videos in a comment on our [Showcase](https://github.com/tririver/git-preprint/issues/1).
+   - Comment on our [Showcase](https://github.com/tririver/git-preprint/issues/1) to share papers featuring executable code and notebooks, machine-checkable proofs and calculations (e.g. in Lean), interactive simulations, real-time data visualizations, 3D models, animations, interactive figures, audio or videos. We especially welcome creative uses of the web that go beyond what a PDF can offer.
    - Submit a pull request to improve the website. Keep the core submission conventions unchanged so earlier papers remain easy to find without requiring authors to update their repositories. Any exception requires community consensus.
    - Work with [INSPIRE](https://inspirehep.net/) and [Google Scholar](https://scholar.google.com/) to improve indexing of preprints hosted on GitHub.
    - Work with publishers to replace arXiv-only policies with guidelines that also accept preprints shared on GitHub and other platforms. See our [guide to journal policies and preprint licenses](preprint-licenses.md).
