@@ -1,5 +1,7 @@
 # Git Preprint
 
+We propose sharing preprints on GitHub, timestamping each version with immutable releases and Zenodo, and using GitHub Topics as searchable subject tags.
+
 ## Why change how we share preprints?
 
 1. **AI plays a growing role in research.** We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. Researchers increasingly use AI to explore hypotheses, design experiments and check calculations. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them. As AI transforms how we do research, we should encourage new approaches and resist rules that stifle them.
