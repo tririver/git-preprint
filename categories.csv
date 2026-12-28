@@ -1,0 +1,156 @@
+code,subject,topic,canonical_topic
+astro-ph.CO,Cosmology and Nongalactic Astrophysics,astro-ph-co,astro-ph-co
+astro-ph.EP,Earth and Planetary Astrophysics,astro-ph-ep,astro-ph-ep
+astro-ph.GA,Astrophysics of Galaxies,astro-ph-ga,astro-ph-ga
+astro-ph.HE,High Energy Astrophysical Phenomena,astro-ph-he,astro-ph-he
+astro-ph.IM,Instrumentation and Methods for Astrophysics,astro-ph-im,astro-ph-im
+astro-ph.SR,Solar and Stellar Astrophysics,astro-ph-sr,astro-ph-sr
+cond-mat.dis-nn,Disordered Systems and Neural Networks,cond-mat-dis-nn,cond-mat-dis-nn
+cond-mat.mes-hall,Mesoscale and Nanoscale Physics,cond-mat-mes-hall,cond-mat-mes-hall
+cond-mat.mtrl-sci,Materials Science,cond-mat-mtrl-sci,cond-mat-mtrl-sci
+cond-mat.other,Other Condensed Matter,cond-mat-other,cond-mat-other
+cond-mat.quant-gas,Quantum Gases,cond-mat-quant-gas,cond-mat-quant-gas
+cond-mat.soft,Soft Condensed Matter,cond-mat-soft,cond-mat-soft
+cond-mat.stat-mech,Statistical Mechanics,cond-mat-stat-mech,cond-mat-stat-mech
+cond-mat.str-el,Strongly Correlated Electrons,cond-mat-str-el,cond-mat-str-el
+cond-mat.supr-con,Superconductivity,cond-mat-supr-con,cond-mat-supr-con
+cs.AI,Artificial Intelligence,cs-ai,cs-ai
+cs.AR,Hardware Architecture,cs-ar,cs-ar
+cs.CC,Computational Complexity,cs-cc,cs-cc
+cs.CE,"Computational Engineering, Finance, and Science",cs-ce,cs-ce
+cs.CG,Computational Geometry,cs-cg,cs-cg
+cs.CL,Computation and Language,cs-cl,cs-cl
+cs.CR,Cryptography and Security,cs-cr,cs-cr
+cs.CV,Computer Vision and Pattern Recognition,cs-cv,cs-cv
+cs.CY,Computers and Society,cs-cy,cs-cy
+cs.DB,Databases,cs-db,cs-db
+cs.DC,"Distributed, Parallel, and Cluster Computing",cs-dc,cs-dc
+cs.DL,Digital Libraries,cs-dl,cs-dl
+cs.DM,Discrete Mathematics,cs-dm,cs-dm
+cs.DS,Data Structures and Algorithms,cs-ds,cs-ds
+cs.ET,Emerging Technologies,cs-et,cs-et
+cs.FL,Formal Languages and Automata Theory,cs-fl,cs-fl
+cs.GL,General Literature,cs-gl,cs-gl
+cs.GR,Graphics,cs-gr,cs-gr
+cs.GT,Computer Science and Game Theory,cs-gt,cs-gt
+cs.HC,Human-Computer Interaction,cs-hc,cs-hc
+cs.IR,Information Retrieval,cs-ir,cs-ir
+cs.IT,Information Theory,cs-it,cs-it
+cs.LG,Machine Learning,cs-lg,cs-lg
+cs.LO,Logic in Computer Science,cs-lo,cs-lo
+cs.MA,Multiagent Systems,cs-ma,cs-ma
+cs.MM,Multimedia,cs-mm,cs-mm
+cs.MS,Mathematical Software,cs-ms,cs-ms
+cs.NA,Numerical Analysis,cs-na,math-na
+cs.NE,Neural and Evolutionary Computing,cs-ne,cs-ne
+cs.NI,Networking and Internet Architecture,cs-ni,cs-ni
+cs.OH,Other Computer Science,cs-oh,cs-oh
+cs.OS,Operating Systems,cs-os,cs-os
+cs.PF,Performance,cs-pf,cs-pf
+cs.PL,Programming Languages,cs-pl,cs-pl
+cs.RO,Robotics,cs-ro,cs-ro
+cs.SC,Symbolic Computation,cs-sc,cs-sc
+cs.SD,Sound,cs-sd,cs-sd
+cs.SE,Software Engineering,cs-se,cs-se
+cs.SI,Social and Information Networks,cs-si,cs-si
+cs.SY,Systems and Control,cs-sy,eess-sy
+econ.EM,Econometrics,econ-em,econ-em
+econ.GN,General Economics,econ-gn,econ-gn
+econ.TH,Theoretical Economics,econ-th,econ-th
+eess.AS,Audio and Speech Processing,eess-as,eess-as
+eess.IV,Image and Video Processing,eess-iv,eess-iv
+eess.SP,Signal Processing,eess-sp,eess-sp
+eess.SY,Systems and Control,eess-sy,eess-sy
+gr-qc,General Relativity and Quantum Cosmology,gr-qc,gr-qc
+hep-ex,High Energy Physics - Experiment,hep-ex,hep-ex
+hep-lat,High Energy Physics - Lattice,hep-lat,hep-lat
+hep-ph,High Energy Physics - Phenomenology,hep-ph,hep-ph
+hep-th,High Energy Physics - Theory,hep-th,hep-th
+math-ph,Mathematical Physics,math-ph,math-ph
+math.AC,Commutative Algebra,math-ac,math-ac
+math.AG,Algebraic Geometry,math-ag,math-ag
+math.AP,Analysis of PDEs,math-ap,math-ap
+math.AT,Algebraic Topology,math-at,math-at
+math.CA,Classical Analysis and ODEs,math-ca,math-ca
+math.CO,Combinatorics,math-co,math-co
+math.CT,Category Theory,math-ct,math-ct
+math.CV,Complex Variables,math-cv,math-cv
+math.DG,Differential Geometry,math-dg,math-dg
+math.DS,Dynamical Systems,math-ds,math-ds
+math.FA,Functional Analysis,math-fa,math-fa
+math.GM,General Mathematics,math-gm,math-gm
+math.GN,General Topology,math-gn,math-gn
+math.GR,Group Theory,math-gr,math-gr
+math.GT,Geometric Topology,math-gt,math-gt
+math.HO,History and Overview,math-ho,math-ho
+math.IT,Information Theory,math-it,cs-it
+math.KT,K-Theory and Homology,math-kt,math-kt
+math.LO,Logic,math-lo,math-lo
+math.MG,Metric Geometry,math-mg,math-mg
+math.MP,Mathematical Physics,math-mp,math-ph
+math.NA,Numerical Analysis,math-na,math-na
+math.NT,Number Theory,math-nt,math-nt
+math.OA,Operator Algebras,math-oa,math-oa
+math.OC,Optimization and Control,math-oc,math-oc
+math.PR,Probability,math-pr,math-pr
+math.QA,Quantum Algebra,math-qa,math-qa
+math.RA,Rings and Algebras,math-ra,math-ra
+math.RT,Representation Theory,math-rt,math-rt
+math.SG,Symplectic Geometry,math-sg,math-sg
+math.SP,Spectral Theory,math-sp,math-sp
+math.ST,Statistics Theory,math-st,math-st
+nlin.AO,Adaptation and Self-Organizing Systems,nlin-ao,nlin-ao
+nlin.CD,Chaotic Dynamics,nlin-cd,nlin-cd
+nlin.CG,Cellular Automata and Lattice Gases,nlin-cg,nlin-cg
+nlin.PS,Pattern Formation and Solitons,nlin-ps,nlin-ps
+nlin.SI,Exactly Solvable and Integrable Systems,nlin-si,nlin-si
+nucl-ex,Nuclear Experiment,nucl-ex,nucl-ex
+nucl-th,Nuclear Theory,nucl-th,nucl-th
+physics.acc-ph,Accelerator Physics,physics-acc-ph,physics-acc-ph
+physics.ao-ph,Atmospheric and Oceanic Physics,physics-ao-ph,physics-ao-ph
+physics.app-ph,Applied Physics,physics-app-ph,physics-app-ph
+physics.atm-clus,Atomic and Molecular Clusters,physics-atm-clus,physics-atm-clus
+physics.atom-ph,Atomic Physics,physics-atom-ph,physics-atom-ph
+physics.bio-ph,Biological Physics,physics-bio-ph,physics-bio-ph
+physics.chem-ph,Chemical Physics,physics-chem-ph,physics-chem-ph
+physics.class-ph,Classical Physics,physics-class-ph,physics-class-ph
+physics.comp-ph,Computational Physics,physics-comp-ph,physics-comp-ph
+physics.data-an,"Data Analysis, Statistics and Probability",physics-data-an,physics-data-an
+physics.ed-ph,Physics Education,physics-ed-ph,physics-ed-ph
+physics.flu-dyn,Fluid Dynamics,physics-flu-dyn,physics-flu-dyn
+physics.gen-ph,General Physics,physics-gen-ph,physics-gen-ph
+physics.geo-ph,Geophysics,physics-geo-ph,physics-geo-ph
+physics.hist-ph,History and Philosophy of Physics,physics-hist-ph,physics-hist-ph
+physics.ins-det,Instrumentation and Detectors,physics-ins-det,physics-ins-det
+physics.med-ph,Medical Physics,physics-med-ph,physics-med-ph
+physics.optics,Optics,physics-optics,physics-optics
+physics.plasm-ph,Plasma Physics,physics-plasm-ph,physics-plasm-ph
+physics.pop-ph,Popular Physics,physics-pop-ph,physics-pop-ph
+physics.soc-ph,Physics and Society,physics-soc-ph,physics-soc-ph
+physics.space-ph,Space Physics,physics-space-ph,physics-space-ph
+q-bio.BM,Biomolecules,q-bio-bm,q-bio-bm
+q-bio.CB,Cell Behavior,q-bio-cb,q-bio-cb
+q-bio.GN,Genomics,q-bio-gn,q-bio-gn
+q-bio.MN,Molecular Networks,q-bio-mn,q-bio-mn
+q-bio.NC,Neurons and Cognition,q-bio-nc,q-bio-nc
+q-bio.OT,Other Quantitative Biology,q-bio-ot,q-bio-ot
+q-bio.PE,Populations and Evolution,q-bio-pe,q-bio-pe
+q-bio.QM,Quantitative Methods,q-bio-qm,q-bio-qm
+q-bio.SC,Subcellular Processes,q-bio-sc,q-bio-sc
+q-bio.TO,Tissues and Organs,q-bio-to,q-bio-to
+q-fin.CP,Computational Finance,q-fin-cp,q-fin-cp
+q-fin.EC,Economics,q-fin-ec,econ-gn
+q-fin.GN,General Finance,q-fin-gn,q-fin-gn
+q-fin.MF,Mathematical Finance,q-fin-mf,q-fin-mf
+q-fin.PM,Portfolio Management,q-fin-pm,q-fin-pm
+q-fin.PR,Pricing of Securities,q-fin-pr,q-fin-pr
+q-fin.RM,Risk Management,q-fin-rm,q-fin-rm
+q-fin.ST,Statistical Finance,q-fin-st,q-fin-st
+q-fin.TR,Trading and Market Microstructure,q-fin-tr,q-fin-tr
+quant-ph,Quantum Physics,quant-ph,quant-ph
+stat.AP,Applications,stat-ap,stat-ap
+stat.CO,Computation,stat-co,stat-co
+stat.ME,Methodology,stat-me,stat-me
+stat.ML,Machine Learning,stat-ml,stat-ml
+stat.OT,Other Statistics,stat-ot,stat-ot
+stat.TH,Statistics Theory,stat-th,math-st

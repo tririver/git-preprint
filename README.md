@@ -1,0 +1,44 @@
+# Git Preprint
+
+## Why change how we share preprints?
+
+1. **AI plays a growing role in research.** We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. Researchers increasingly use AI to explore hypotheses, design experiments and check calculations. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them.
+2. **Authors should decide when to share their preprints.** We think [screening preprints before they appear on arXiv](https://info.arxiv.org/help/moderation/index.html) is outdated. Authors can share their work immediately, and readers can choose whose recommendations to follow.
+3. **A paper can do anything a web page can.** On [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), readers can watch animations, run programs and interact with figures right in the paper. Authors can also include slides and video recordings of their talks.
+
+We’re grateful to arXiv for more than three decades of making new research freely available to readers around the world. We believe it’s time to move on.
+
+## How to share a preprint
+
+With today’s internet infrastructure, we can easily do better if we agree on a few simple conventions.
+
+1. **Share your preprint.** [Create a public GitHub repository](https://github.com/new) for each paper. Add a README, then use **Add file → Upload files** to upload the paper in any format. Click **Commit changes**.
+2. **Add topics.** Click the gear next to **About**. Under **Topics**, enter `git-preprint` and your [subject topics](categories.csv), pressing Enter after each. Use lowercase and replace dots with hyphens (`astro-ph.CO` → `astro-ph-co`). Click **Save changes**.
+3. **Set up archiving before your first release.** In **Settings → Releases**, enable [release immutability](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes). Link your GitHub account to Zenodo and [switch on the repository](https://help.zenodo.org/docs/vcs/enable-repository/).
+4. **Release and verify your preprint.** Under **Releases**, create a public release tagged `v1`. We recommend archiving each version on Zenodo. Open the version DOI, check the archived paper and link the DOI in your README. Use `v2`, `v3` and so on for revisions.
+5. **Using arXiv too?** Feel free to share your preprint on GitHub before or after it appears on arXiv.
+
+If you work with an AI assistant, point the assistant to this page or turn [AGENTS.md](AGENTS.md) into a reusable agent skill.
+
+## Find papers
+
+Search GitHub for `topic:git-preprint topic:hep-th` or browse by subject.
+
+[All preprints](https://github.com/search?q=topic%3Agit-preprint+is%3Apublic&type=repositories) · [hep-th](https://github.com/search?q=topic%3Agit-preprint+topic%3Ahep-th+is%3Apublic&type=repositories) · [gr-qc](https://github.com/search?q=topic%3Agit-preprint+topic%3Agr-qc+is%3Apublic&type=repositories) · [astro-ph.CO](https://github.com/search?q=topic%3Agit-preprint+topic%3Aastro-ph-co+is%3Apublic&type=repositories) · [hep-th ∩ gr-qc](https://github.com/search?q=topic%3Agit-preprint+topic%3Ahep-th+topic%3Agr-qc+is%3Apublic&type=repositories)
+
+## FAQ
+
+1. **Should I follow these guidelines?**\
+   Not necessarily. Use whichever guidelines work for you. Shared conventions make your paper easier to find, and the more authors adopt them, the easier it becomes for everyone to discover new research.
+2. **How do I search by author?**\
+   On Zenodo, use [`creators.name:"Last, First"`](https://zenodo.org/search?q=creators.name%3A%22Last%2C%20First%22), replacing the placeholders with the author’s name. To distinguish namesakes, use [`creators.orcid`](https://help.zenodo.org/guides/search/) when available.
+3. **How can my paper get indexed?**\
+   **INSPIRE** [recommends posting preprints to arXiv](https://help.inspirehep.net/knowledge-base/adding-material-to-inspire/). Its daily imports cover categories including `hep-th`, `gr-qc` and `astro-ph.CO`. A GitHub release and Zenodo DOI alone do not trigger that import. **Google Scholar** can crawl a public GitHub Pages site without arXiv. Include the full abstract, citation metadata and a link to the full text. [AGENTS.md](AGENTS.md#prepare-the-google-scholar-page) covers automatic setup.
+4. **Can citations to the arXiv and GitHub versions be combined?**\
+   **Google Scholar** may group copies under [All versions](https://scholar.google.com/intl/en/scholar/help.html). If both appear separately in your profile, select them and click [Merge](https://scholar.google.com/intl/en/scholar/citations.html). Your profile counts each citing paper once. **INSPIRE** counts references linked to its records. If both copies have records, [report the duplicate](https://help.inspirehep.net/knowledge-base/corrections-2/) with both IDs. For a missing citation, [correct the reference](https://help.inspirehep.net/knowledge-base/correcting-references/) on the citing paper.
+5. **What about sharing older papers?**\
+   It's up to your choice. arXiv already does an excellent job of preserving older papers. Consider giving readers a modern HTML edition with recorded talks, slides and code. To make clear when the work first appeared, include the original date and link to the arXiv entry or publication record.
+
+## License
+
+[MIT](LICENSE). Subject codes and names come from [arxiv-base](https://github.com/arXiv/arxiv-base/blob/56c3490e658d3aba5a146483089a6ce2f892e76f/arxiv/taxonomy/definitions.py) under its [MIT license](THIRD_PARTY_LICENSES/arxiv-base.txt).
