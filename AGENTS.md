@@ -31,7 +31,11 @@ For an inflation paper spanning theory, gravity and cosmology, a suitable set is
 
 ### Prepare the Zenodo record
 
-Use the authors' title, ordered creators, abstract, version and chosen license. Include confirmed ORCIDs and affiliations when available. Check any existing [`.zenodo.json`](https://help.zenodo.org/docs/vcs/describe-software/zenodo-json/) and `CITATION.cff` for conflicts. Zenodo gives the JSON file precedence.
+Use the authors' title, ordered creators, abstract, version and chosen license. Include confirmed ORCIDs and affiliations when available.
+
+Before sharing, check the authors’ license choice against any known funder requirements and the target journal’s current policy on both the preprint license and the hosting platform. Use the [journal policy guide](preprint-licenses.md) as a starting point. Check which rights cover the paper, code and third-party materials separately. Never apply this project’s MIT license to a paper by default.
+
+Before publishing the GitHub Release, check the [license Zenodo will use](https://support.zenodo.org/help/en-gb/24-github-gitlab-integration/149-how-to-specify-a-license-for-a-software-record-on-github-gitlab). For software releases, the integration checks [`.zenodo.json`](https://help.zenodo.org/docs/vcs/describe-software/zenodo-json/), then `CITATION.cff`, then the repository license, then Zenodo’s default. If the author’s choice is missing, ambiguous or conflicts with the planned deposit, ask the user before proceeding. Never select a license on the author’s behalf.
 
 For a preprint, use the following [metadata fields](https://developers.zenodo.org/) in the full `.zenodo.json` record.
 
