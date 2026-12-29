@@ -24,7 +24,7 @@ With today’s internet infrastructure, we can easily do better if we agree on a
 2. **Add topics.** Shared topics make it easy to find your preprint by subject on GitHub. Click the gear next to **About**. Under **Topics**, enter `git-preprint` and your [subject topics](categories.csv), pressing Enter after each. We follow arXiv’s subject codes, such as `hep-th` and `gr-qc`. For codes with a dot, replace the dot with a hyphen and use lowercase, so `astro-ph.CO` becomes `astro-ph-co`. Click **Save changes**.
 3. **Set up archiving before your first release.** GitHub locks the release files, and Zenodo independently records a timestamp for each deposit. In **Settings → Releases**, enable [release immutability](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes). Link your GitHub account to Zenodo and [switch on the repository](https://help.zenodo.org/docs/vcs/enable-repository/).
 4. **Release and verify your preprint.** Under **Releases**, create a public release with a [version number](structure.md#version-numbering) of your choice. Archive each release on Zenodo, open the version DOI, check the archived paper and link the DOI in your README.
-5. **Using arXiv too?** You can share your preprint on GitHub before or after it appears on arXiv, subject to your target journal’s policy.
+5. **Using arXiv too?** Feel free to share your preprint on GitHub before or after it appears on arXiv, subject to your target journal’s policy.
 
 If you work with an AI assistant, point the assistant to this page or turn [AGENTS.md](AGENTS.md) into a reusable agent skill.
 
