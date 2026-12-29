@@ -8,12 +8,14 @@ Use one public repository per preprint with the shared topic and subject topics.
 
 Preparation is local by default. Making a repository public exposes its history. Publishing an immutable GitHub Release locks its tag and assets and can trigger a permanent deposit. Perform these actions only when authorized.
 
+**Check for sensitive data** before making a repository public, pushing to a public repository or publishing a release. Review the files, Git history and release assets about to become public, including `.env` files, AI chat logs and notebook outputs. If you find API keys, tokens, other credentials, private URLs, confidential material or personal details unintended for public release, pause and alert the author without quoting sensitive content. Recommend immediate revocation or rotation of exposed credentials.
+
 ## Prepare a preprint
 
 1. Identify the files to share, author order, abstract, intended entry point and any existing public versions. For older papers, show the original posting or formal publication date and link to the corresponding arXiv entry or publication record in the README and release notes, and on any existing paper page. Preserve author spelling, equations, citations and scientific claims. Flag missing information instead of inventing it.
 2. Use the [README template](structure.md#readme-template) as a guide. Put the title, authors in manuscript order or as specified by the authors, links to the paper or key files and abstract first. Include subject codes, citations, licenses and a short reproduction command where applicable.
 3. Commit the README and the preprint in the authors’ [chosen format](structure.md). A research working directory requires no separate manuscript. For an interactive paper, include local scripts, styles, figures and redistributable data. Document dependencies, build steps and any external inputs. A live Pages URL can change after release.
-4. Test the preprint from a clean checkout of the candidate commit. Check links, equations and figures. For interactive papers, exercise a control. Reproduce a stated result when the environment permits. Report the test and its outcome. Identify missing files, private URLs, credentials or material the authors cannot redistribute before any public push.
+4. Test the preprint from a clean checkout of the candidate commit. Check links, equations and figures. For interactive papers, exercise a control. Reproduce a stated result when the environment permits. Report the test and its outcome. Identify missing files or material the authors cannot redistribute before any public push.
 5. Prepare a short release summary for the authors. Include the proposed topics, tag, full commit SHA, entry point, downloads and archive metadata. Distinguish changes to the research findings from updates to supporting materials.
 
 ### Metadata and author decisions
