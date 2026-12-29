@@ -14,7 +14,7 @@ We propose sharing preprints on GitHub, timestamping each version with immutable
    - We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them. As AI transforms how we do research, we should encourage new approaches and resist rules that stifle them.
    - We think [screening preprints before they appear on arXiv](https://info.arxiv.org/help/moderation/index.html) is outdated. Authors can share their work immediately, and readers can choose whose recommendations to follow.
 
-We’re grateful to arXiv for more than three decades of making new research freely available to readers around the world. We believe there’s still plenty of room for innovation in how we share and interact with research.
+We can share our research as a traditional preprint written for publication, as the working directory from an AI-assisted research project, or as an engaging, interactive web experience.
 
 ## How to share a preprint
 
