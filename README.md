@@ -2,6 +2,8 @@
 
 We propose sharing preprints on GitHub, timestamping each version with immutable releases and Zenodo, and using GitHub Topics as searchable subject tags.
 
+![A researcher shares an interactive preprint with a reader and an AI agent. The paper appears in a search for today’s hep-th papers.](assets/sharing-preprints.png)
+
 ## Why change how we share preprints?
 
 1. **In the AI era, we can go beyond paper formats.**
