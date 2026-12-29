@@ -8,7 +8,7 @@ We propose sharing preprints on GitHub, timestamping each version with immutable
 
 1. **In the AI era, we can go beyond paper formats.**
    - Researchers who rely heavily on AI may wonder whether a small finding justifies the time it takes to write and format a full paper. They may still want to share preliminary results and explain what they haven’t had time to verify.
-   - Researchers already share a great deal of work on GitHub, scattered across individual repositories. Beyond a few well-known projects, it’s hard to find this work and even harder to follow new developments day by day.
+   - Researchers already share a great deal of work on GitHub, scattered across individual repositories. Beyond a few well-known projects, it’s hard to discover relevant research and even harder to follow new developments day by day.
    - On [GitHub Pages](https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages), readers can run code in notebooks, check proofs and calculations in Lean, vary simulation parameters and explore live plots and 3D models right in the paper. Authors can also embed animations, slides and recorded talks. An `AGENTS.md` file in the paper’s repository can help other researchers’ AI agents pick up where the authors left off.
 2. **Authors should decide how and when to share their preprints.**
    - We find the focus on language tools in [arXiv’s AI policy](https://info.arxiv.org/help/moderation/index.html) too narrow. We are concerned that arXiv is putting a growing number of sound research papers on hold or rejecting them. As AI transforms how we do research, we should encourage new approaches and resist rules that stifle them.
