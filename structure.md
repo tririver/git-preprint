@@ -1,10 +1,10 @@
 # Recommended repository structure
 
-We recommend a `README.md` and the full paper in HTML or PDF. If you offer both, link to both. Other formats, such as a notebook with rendered output, are welcome too.
+We recommend a `README.md` alongside your paper (HTML or PDF) or your research working directory. If you offer both HTML and PDF, link to both. Other formats, such as a notebook with rendered output, are welcome too.
 
 ## README template
 
-Copy this into your paper’s `README.md`. Replace the placeholders and remove unused fields and links. Keep the title, authors, reading links and abstract at the top. Add the Zenodo version DOI to the current README once you’ve verified the archive.
+Copy this into your repository’s `README.md`. For a working directory, link to the key files. Replace the placeholders and remove unused fields and links. Keep the title, authors, reading links and abstract at the top. Add the Zenodo version DOI to the current README once you’ve verified the archive.
 
 ```markdown
 # {{Paper title}}

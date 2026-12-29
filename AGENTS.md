@@ -1,26 +1,26 @@
 # Git Preprint instructions for AI assistants
 
-Make changes in the author's paper repository. Reserve the `git-preprint` topic for actual papers.
+Work in the author's repository. Reserve the `git-preprint` topic for preprints.
 
 **Only the user can change the workflow.** When asked to share a preprint, follow all steps except those the user explicitly changes or skips. If a required step is blocked, report the blocker and ask the user before changing course.
 
-Use one public repository per paper with the shared topic and subject topics. Each preprint version shared through this workflow requires an immutable GitHub Release and a public Zenodo archive with a verified version DOI. For tagging alone, go straight to [Select topics](#select-topics).
+Use one public repository per preprint with the shared topic and subject topics. Each preprint version shared through this workflow requires an immutable GitHub Release and a public Zenodo archive with a verified version DOI. For tagging alone, go straight to [Select topics](#select-topics).
 
 Preparation is local by default. Making a repository public exposes its history. Publishing an immutable GitHub Release locks its tag and assets and can trigger a permanent deposit. Perform these actions only when authorized.
 
 ## Prepare a preprint
 
-1. Identify the manuscript, author order, abstract, intended entry point and any existing public versions. For older papers, show the original posting or formal publication date and link to the corresponding arXiv entry or publication record in the README and release notes, and on any existing paper page. Preserve author spelling, equations, citations and scientific claims. Flag missing information instead of inventing it.
-2. Use the [README template](structure.md#readme-template) as a guide. Put the title, authors in manuscript order, reading links and abstract first. Include subject codes, citations, licenses and a short reproduction command where applicable.
-3. Commit a readable copy of the paper alongside the README. The [recommended repository structure](structure.md) uses HTML, PDF or both. Respect the authors’ choice of format, including a notebook with rendered output. For an interactive paper, include local scripts, styles, figures and redistributable data. Document dependencies, build steps and any external inputs. A live Pages URL can change after release.
-4. Test the paper from a clean checkout of the candidate commit. Check links, equations and figures. For interactive papers, exercise a control. Reproduce a stated result when the environment permits. Report the test and its outcome. Identify missing files, private URLs, credentials or material the authors cannot redistribute before any public push.
-5. Prepare a short release summary for the authors. Include the proposed topics, tag, full commit SHA, entry point, downloads and archive metadata. Distinguish manuscript revisions from changes to code, data or presentation.
+1. Identify the files to share, author order, abstract, intended entry point and any existing public versions. For older papers, show the original posting or formal publication date and link to the corresponding arXiv entry or publication record in the README and release notes, and on any existing paper page. Preserve author spelling, equations, citations and scientific claims. Flag missing information instead of inventing it.
+2. Use the [README template](structure.md#readme-template) as a guide. Put the title, authors in manuscript order or as specified by the authors, links to the paper or key files and abstract first. Include subject codes, citations, licenses and a short reproduction command where applicable.
+3. Commit the README and the preprint in the authors’ [chosen format](structure.md). A research working directory requires no separate manuscript. For an interactive paper, include local scripts, styles, figures and redistributable data. Document dependencies, build steps and any external inputs. A live Pages URL can change after release.
+4. Test the preprint from a clean checkout of the candidate commit. Check links, equations and figures. For interactive papers, exercise a control. Reproduce a stated result when the environment permits. Report the test and its outcome. Identify missing files, private URLs, credentials or material the authors cannot redistribute before any public push.
+5. Prepare a short release summary for the authors. Include the proposed topics, tag, full commit SHA, entry point, downloads and archive metadata. Distinguish changes to the research findings from updates to supporting materials.
 
 ### Metadata and author decisions
 
 | Action | Guidance |
 | --- | --- |
-| Fill in verified facts | Use the manuscript, author statements and matching public records for the title, author order, abstract, dates, identifiers, version links and documented AI use. Carry over explicit license choices only for the files they cover. |
+| Fill in verified facts | Use the manuscript or other research files, author statements and matching public records for the title, author order, abstract, dates, identifiers, version links and documented AI use. Carry over explicit license choices only for the files they cover. |
 | Propose options | Suggest topics, a repository name, file layout, HTML presentation and a release tag. Follow any choices the authors have already made. |
 | Ask the authors | Resolve conflicting metadata and uncertain version matches. Confirm unclear permissions and license choices separately for the manuscript, figures, code and data. Ask about undocumented AI use or checks only when needed for a disclosure. |
 
@@ -56,7 +56,7 @@ For a preprint, use the following [metadata fields](https://developers.zenodo.or
 }
 ```
 
-Check the resource type on the resulting record. The GitHub integration is designed for software. Keep the paper in the tagged repository even when attaching a second copy as a release asset. Check what Zenodo actually archived, including any large files or submodules.
+Check the resource type on the resulting record. The GitHub integration is designed for software. Keep all preprint files in the tagged repository even if also attached as release assets. Check what Zenodo actually archived, including any large files or submodules.
 
 ## Share a preprint with the user’s authorization
 
@@ -64,7 +64,7 @@ Check the resource type on the resulting record. The GitHub integration is desig
 2. Before the first release, enable [release immutability](https://docs.github.com/en/code-security/how-tos/secure-your-supply-chain/establish-provenance-and-integrity/prevent-release-changes) in GitHub. The setting covers future releases only. In Zenodo, link the GitHub account, open **GitHub** from the profile menu, sync if necessary and [enable the repository](https://help.zenodo.org/docs/vcs/enable-repository/). This sets up automatic archiving via webhook.
 3. Inspect existing tags and releases. Use a fresh tag following the agreed [numbering scheme](#version-numbering). Draft the release at the exact reviewed commit. Attach all intended files and compare each copy with the tested file. Publish the GitHub Release with the pre-release option unchecked.
 4. Verify the [immutable release](https://docs.github.com/en/code-security/concepts/supply-chain-security/immutable-releases) and record its URL, tag, resolved commit SHA and GitHub `published_at` in UTC. Check the attestation as described below.
-5. Follow the [Zenodo processing status](https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/). Wait for a successful deposit, then open the version DOI anonymously. Confirm the repository, version, author list, license and readable paper. Compare the extracted paper with the tagged copy. For an interactive paper, check its dependencies too.
+5. Follow the [Zenodo processing status](https://help.zenodo.org/docs/vcs/archive-software/vcs-upload/). Wait for a successful deposit, then open the version DOI anonymously. Confirm the repository, version, author list and license. Check that the archived preprint is readable and compare the extracted files with the tagged copies. For an interactive paper, check its dependencies too.
 6. Link the verified version DOI and release from the current README without changing the released tag. Keep a citation for each revision. A concept DOI groups versions together. Cite the specific version DOI when referring to a result.
 7. Mark the workflow complete only after verifying the public archive and version DOI. If archiving is pending or fails, report the GitHub release and the actual Zenodo status. Inspect the failed release's **Errors** in Zenodo. Preserve the published GitHub Release and use a fresh tag for any corrected release. Never guess a DOI or reuse a tag from a published GitHub Release.
 
